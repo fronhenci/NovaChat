@@ -1,0 +1,13 @@
+{
+  "name": "nova-chat",
+  "version": "1.0.0",
+  "description": "NovaChat is a private real-time chat and voice platform with host-and-join rooms.",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.8.0"
+  }
+}
